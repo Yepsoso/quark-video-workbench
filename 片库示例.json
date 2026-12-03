@@ -1,0 +1,18 @@
+[
+  {
+    "name": "我的示例电影",
+    "kind": "电影",
+    "year": "2026",
+    "groups": [
+      {
+        "label": "正片",
+        "videos": [
+          [
+            "打开电影",
+            "https://pan.quark.cn/s/replace-me"
+          ]
+        ]
+      }
+    ]
+  }
+]
